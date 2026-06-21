@@ -1,0 +1,6 @@
+fine_tuned_soccer_model/
+fine_tuned_soccer_model.zip
+.venv/
+fine_tuned_soccer_model/
+fine_tuned_soccer_model.zip
+*.safetensors

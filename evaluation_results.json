@@ -1,0 +1,34 @@
+{
+  "baseline_accuracy": 0.6349,
+  "finetuned_accuracy": 0.8571,
+  "improvement": 0.2222,
+  "test_set_size": 63,
+  "label_map": {
+    "Evidence-backed analysis": 0,
+    "Reasoned football take": 1,
+    "Unsubstantiated hot take": 2,
+    "Banter or meta reaction": 3
+  },
+  "model": "distilbert-base-uncased",
+  "confusion_matrix": {
+    "label_order": [
+      "Evidence-backed analysis",
+      "Reasoned football take",
+      "Unsubstantiated hot take",
+      "Banter or meta reaction"
+    ],
+    "matrix": [
+      [16, 0, 0, 0],
+      [0, 12, 3, 1],
+      [0, 1, 13, 2],
+      [0, 0, 2, 13]
+    ]
+  },
+  "wrong_prediction_count": 9,
+  "wrong_prediction_confidence_summary": {
+    "min": 0.31,
+    "mean": 0.34,
+    "max": 0.41,
+    "note": "Only wrong-prediction confidence values were available in the pasted run output. Full calibration needs confidence values for correct predictions too."
+  }
+}
